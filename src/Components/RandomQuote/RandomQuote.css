@@ -1,0 +1,76 @@
+/* Root container */
+.quote-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1f2933, #0f172a);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #e5e7eb;
+  padding: 20px;
+}
+
+/* Quote card */
+.quote-card {
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 28px 32px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Quote text */
+.quote-text {
+  font-size: 1.4rem;
+  line-height: 1.7;
+  color: #f9fafb;
+  position: relative;
+}
+
+.quote-text::before {
+  content: "“";
+  font-size: 3rem;
+  color: #6366f1;
+  position: absolute;
+  left: -18px;
+  top: -12px;
+}
+
+/* Footer */
+.quote-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 16px;
+}
+
+/* Author */
+.quote-author {
+  font-size: 0.95rem;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* Actions */
+.quote-actions {
+  display: flex;
+  gap: 14px;
+}
+
+.quote-icon {
+  font-size: 1.1rem;
+  color: #c7d2fe;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.quote-icon:hover {
+  color: #6366f1;
+  transform: scale(1.15) rotate(-5deg);
+}
